@@ -1,4 +1,10 @@
 # Fun stuff in raylib
---- 
-this is just a project made for fun and exploring the possibilities of raylib 
+<p>made for fun and exploring raylib</p>
+
+---
+for compiling
+```console
+$ make
+```
+---
 ![showcase](img/showcase.png)
